@@ -5,6 +5,8 @@ permissions:
   contents: read
 jobs:
   tests:
+    # Runs in learners' copies only, not in the EDUBODHI template itself (where every milestone is still a to-do).
+    if: github.repository != 'edubodhitrainings-cloud/edubodhi-agent-lab'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
