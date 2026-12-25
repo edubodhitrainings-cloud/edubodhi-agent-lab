@@ -1,0 +1,19 @@
+{
+  "name": "EDUBODHI AI Agent Lab",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "hostRequirements": { "cpus": 2 },
+  "postCreateCommand": "pip install --user -r requirements.txt",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-python.python"],
+      "settings": { "python.testing.pytestEnabled": true, "python.testing.pytestArgs": ["tests"] }
+    },
+    "codespaces": { "openFiles": ["README.md", "agent/tools.py"] }
+  },
+  "secrets": {
+    "GEMINI_API_KEY": {
+      "description": "Your own free Gemini API key from Google AI Studio. Only needed for chat.py and the evals, not for the automatic checks.",
+      "documentationUrl": "https://aistudio.google.com/apikey"
+    }
+  }
+}

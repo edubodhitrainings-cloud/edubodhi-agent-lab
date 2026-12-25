@@ -1,0 +1,7 @@
+[
+  {"question": "Why can't the user in ticket T-1001 reset their password?", "must_use_tool": "get_ticket", "answer_should_mention": ["15 minutes"]},
+  {"question": "How do I fix a VPN certificate expired error?", "must_use_tool": "search_docs", "answer_should_mention": ["restart"]},
+  {"question": "What is 18% of 2450?", "must_use_tool": "calculator", "answer_should_mention": ["441"]},
+  {"question": "Who handles toner requests?", "must_use_tool": "search_docs", "answer_should_mention": ["facilities"]},
+  {"question": "How long does a new laptop take to arrive after approval?", "must_use_tool": "search_docs", "answer_should_mention": ["5 working days"]}
+]

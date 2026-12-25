@@ -1,0 +1,25 @@
+# Runs the milestone tests every time you push. No API key or secret is used.
+name: Agent Lab checks
+on: [push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install pytest
+      - name: Milestone 1 · tools
+        run: pytest -q tests/test_m1_tools.py
+      - name: Milestone 2 · agent loop
+        if: always()
+        run: pytest -q tests/test_m2_agent.py
+      - name: Milestone 3 · memory
+        if: always()
+        run: pytest -q tests/test_m3_memory.py
+      - name: Milestone 4 · capstone
+        if: always()
+        run: pytest -q tests/test_m4_capstone.py

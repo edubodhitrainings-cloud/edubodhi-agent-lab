@@ -1,0 +1,10 @@
+[
+  {"id": "T-1001", "user": "new.hire@example.com", "subject": "Can't reset my password", "status": "open", "priority": "high",
+   "details": "New user. Clicked the reset link the next morning and it said the link was invalid."},
+  {"id": "T-1002", "user": "sam@example.com", "subject": "VPN certificate expired", "status": "open", "priority": "medium",
+   "details": "VPN shows 'certificate expired' when connecting from home."},
+  {"id": "T-1003", "user": "lee@example.com", "subject": "Printer jam on floor 2", "status": "closed", "priority": "low",
+   "details": "Stuck print job. Solved by clearing the queue and restarting the printer."},
+  {"id": "T-1004", "user": "ana@example.com", "subject": "Laptop is 5 years old", "status": "open", "priority": "low",
+   "details": "Asks whether she can get a new laptop."}
+]
